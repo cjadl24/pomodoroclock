@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pomodoro Clock</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="grid-lines"></div>
+    
+    <div class="container">
+        <header>
+            <h1>Pomodoro Clock</h1>
+            <div class="subtitle">LOCKED IN!</div>
+        </header>
+
+        <div class="dashboard">
+            <div class="card timer-card">
+                <div class="timer-circle">
+                    <svg width="200" height="200" viewBox="0 0 200 200">
+                        <circle class="circle-bg" cx="100" cy="100" r="90" />
+                        <circle class="circle-progress" cx="100" cy="100" r="90" />
+                    </svg>
+                    <div class="timer-text" id="time">30:00</div>
+                </div>
+
+                <div class="mode-indicator" id="mode">WORK</div>
+
+                <div class="controls">
+                    <button id="start" class="btn"><i class="fas fa-play"></i> Start</button>
+                    <button id="pause" class="btn"><i class="fas fa-pause"></i> Pause</button>
+                    <button id="reset" class="btn"><i class="fas fa-redo"></i> Reset</button>
+                </div>
+
+                <div class="session-counter">
+                    <span>Completed Sessions: </span>
+                    <span id="sessions">0</span>
+                </div>
+            </div>
+
+            <div class="card mode-selector">
+                <h2><i class="fas fa-clock"></i> MODES</h2>
+                <div class="mode-btns">
+                    <button class="mode-option active" data-mode="work">Work<br><span>30 min</span></button>
+                    <button class="mode-option" data-mode="short">Short Break<br><span>5 min</span></button>
+                    <button class="mode-option" data-mode="long">Long Break<br><span>15 min</span></button>
+                </div>
+            </div>
+        </div>
+
+        <footer>
+            <p>Clarence John De Leon &copy; 2025 | Pomodoro Clock</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
